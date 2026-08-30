@@ -1,0 +1,27 @@
+{
+  "name": "psn-account-id",
+  "version": "1.0.0",
+  "description": "Get your PlayStation Network Account ID for Chiaki.",
+  "license": "MIT",
+  "bin": {
+    "psn-account-id": "bin/psn-account-id.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "chiaki",
+    "playstation",
+    "psn",
+    "remote-play",
+    "cli"
+  ]
+}
